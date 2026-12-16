@@ -1,0 +1,5 @@
+# Ignore runtime shop database and backups created when testing locally
+data/
+*.db
+*.db-wal
+*.db-shm
